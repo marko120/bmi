@@ -44,6 +44,14 @@
                 }
 
 
+                double atlag = 0;
+                foreach (var diak in list)
+                {
+                    atlag += diak.Testsuly;
+                }
+                atlag /= list.Count;
+                Console.WriteLine($"d.feladat: A diákok átlagos testsúlya: {atlag} kg");
+
             }
 
         }

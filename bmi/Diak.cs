@@ -43,7 +43,9 @@ namespace bmi
             {
                 return "elhízott";
             }
+           
         }
+       
     }
 }
 
