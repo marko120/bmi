@@ -18,6 +18,26 @@
                 Diak d = new Diak(nev, eletkor, magassag, testsuly);
                 list.Add(d);
 
+
+                foreach (var diak in list)
+                {
+                    Console.WriteLine(d);
+                }
+                Console.WriteLine($"3.feladat : A diákok száma: {list.Count} ");
+
+
+                Diak legmagasabb = list[0];
+                foreach (var diak in list)
+                {
+                    if (diak.Magassag > legmagasabb.Magassag)
+                    {
+                        legmagasabb = diak;
+                    }
+                }
+
+                Console.WriteLine($"b.feladat: A legmagasabb diák: {legmagasabb.Nev}, {legmagasabb.Magassag} cm");
+
+
             }
 
         }
