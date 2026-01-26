@@ -23,6 +23,7 @@
                 {
                     Console.WriteLine(d);
                 }
+                Console.WriteLine("-----------");
                 Console.WriteLine($"3.feladat : A diákok száma: {list.Count} ");
 
 
@@ -36,6 +37,11 @@
                 }
 
                 Console.WriteLine($"b.feladat: A legmagasabb diák: {legmagasabb.Nev}, {legmagasabb.Magassag} cm");
+
+                foreach (var diak in list)
+                {
+                    Console.WriteLine($"{diak.Nev} - {diak.Bmi()}");
+                }
 
 
             }
